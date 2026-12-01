@@ -6,6 +6,8 @@ School of Mathematics, Statistics and Mechanics
 Beijing University of Technology  
 Beijing, China
 
+**Email:** liusama@emails.bjut.edu.cn
+
 **Incoming Graduate Student at Beihang University**
 
 School of Mechanical Engineering and Automation  
