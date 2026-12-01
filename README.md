@@ -1,16 +1,32 @@
-## Hi there 👋
+# Siming Liu
 
-<!--
-**SimingLiu23/SimingLiu23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Undergraduate Student at Beijing University of Technology (BJUT)**
 
-Here are some ideas to get you started:
+School of Mathematics, Statistics and Mechanics  
+Beijing University of Technology  
+Beijing, China
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Incoming Graduate Student at Beihang University**
+
+School of Mechanical Engineering and Automation  
+Beihang University  
+Beijing, China
+
+## Academic Interests
+
+- Applied Mathematics
+- Machine Learning
+- Scientific Computing
+- Computational Mechanics
+- Artificial Intelligence
+
+## Education
+
+- **Beijing University of Technology (BJUT)**  
+  B.Sc. in Mathematics and Applied Mathematics  
+  September 2023 – Present
+
+- **Beihang University**  
+  Incoming Graduate Student  
+  School of Mechanical Engineering and Automation
+
